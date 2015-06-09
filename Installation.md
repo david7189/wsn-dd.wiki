@@ -4,4 +4,4 @@ First things first: You need a Linux machine. You can work on a virtual machine 
 
 Once you have your environment all set up, you need to have SNEE properly installed on your machine. Steps for doing so are available (or should be) [here](https://github.com/SNEEManchester/SNEEManchester.github.io/wiki).
 
-Download the code from this 
+Download the code from this Github page ([here](https://github.com/david7189/wsn-dd/)) and place it in the _htdocs_ folder of lampp.
