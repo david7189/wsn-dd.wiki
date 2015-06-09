@@ -38,3 +38,5 @@ Now click on the second tab called _SQL_, paste all of the contents you copied f
 ![DB3](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/db3.png)
 
 You should see a green message saying that the SQL queries were executed correctly.
+
+Next up is the Google API that the project will use to log in users using their Google accounts. Essentially, you need a _Client ID_ and a _Client Secret_ which are provided by Google. We will provide you with some general instructions for obtaining them, but you will find the official documentation from [this site](https://developers.google.com/api-client-library/php/auth/api-keys)
