@@ -37,5 +37,4 @@ Now click on the second tab called _SQL_, paste all of the contents you copied f
 
 ![DB3](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/db3.png)
 
-You should see a green message saying that the SQL queriess were executed correctly.
-
+You should see a green message saying that the SQL queries were executed correctly.
