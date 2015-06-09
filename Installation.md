@@ -50,3 +50,16 @@ Go to the XAMPP management GUI you opened earlier (if you closed it, you can reo
 If everything's been done correctly so far, it's finally time to test the tool on your browser. Go to _localhost/wsn_dd_ and if you see the following screen, congratulations and welcome to the Wireless Sensor Network Deployment Design tool:
 
 ![Project](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/project.png)
+
+## Optional: Running the project as a web server
+
+The xampp you installed is configured by default to run display webpages that are requested only inside localhost. You need to configure it to allow it to be accessed from remote locations (like an actual web server).
+
+Do the following from a terminal as root user:
+
+```console
+# cd /opt/lampp/etc/extra
+# nano httpd-xampp.conf
+```
+
+That'll let you open the file _httpd-xampp.conf_ for editing. Go to the end of the file and put a hash sign at the beginning of all the lines after the one that says: **New XAMPP security concept**.
