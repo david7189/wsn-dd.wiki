@@ -11,4 +11,3 @@ Once installed, go to [User Guide](https://github.com/david7189/wsn-dd/wiki/User
 Finally, go to [Developer Information](https://github.com/david7189/wsn-dd/wiki/Developer-Information) to learn detailed information on how the tool works in case you want to improve or tweak some the code.
 
 We've all worked hard on this tool and expect you'll find it intuitive and easy to use. However, In case you find a bug or need more information than what is provided in this Wiki, feel free to email me at david7189@gmail.com.
-![DB](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/db.png)
