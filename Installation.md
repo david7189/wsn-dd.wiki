@@ -25,5 +25,8 @@ That should open a GUI that helps you manage the XAMPP services. On this window,
 
 ![Services](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/services.png)
 
-Now, go to your default browser and type "localhost/phpmyadmin" on the URL. You should be redirected to the MySQL management site. Click on the first tab that says "Databases" and on the _Create database_ form, type "wsn-dd"
+Now, go to your default browser and type "localhost/phpmyadmin" on the URL. You should be redirected to the MySQL management site. Click on the first tab that says "Databases" and on the _Create database_ form, type "wsn-dd" and click on "Create":
+
 ![DB](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/db.png)
+
+You have just created the database that will be used to store the data of the deployments you will create.
