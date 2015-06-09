@@ -33,4 +33,6 @@ You have just created the database that will be used to store the data of your f
 
 ![DB2](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/db2.png)
 
-Now click on the second tab called _SQL_ and paste all of the contents you copied from the _SQL_TABLES_2.sql_ file.
+Now click on the second tab called _SQL_, paste all of the contents you copied from the _SQL_TABLES_2.sql_ file and click on the **Go** button:
+
+![DB3](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/db3.png)
