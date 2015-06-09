@@ -9,7 +9,8 @@ You need to have Apache, PHP and MySQL installed. For this purpose, we have chos
 Download the code from this Github page ([here](https://github.com/david7189/wsn-dd/)) and place it in a new folder called _wsn_dd_ that you need to create inside the _htdocs_ folder of your xampp environment (on DEB distros, this is _/opt/lampp/htdocs_).
 
 Create a global variable called WSN_DD that points to the _wsn_dd_ folder you created in the previous step. This can be achieved in a number of ways. The easiest is to edit the _.bashrc_ file that resides inside the root folder of the user account you will be working in and put a new line at the end declaring the new variable. The detailed instrunctions for doing so are:
-`asd`
-`$ cd
+```
+$ cd
 $ echo "export WSN_DD=/opt/lampp/htdocs/wsn_dd" >> .bashrc
-$ source .bashrc`
+$ source .bashrc
+```
