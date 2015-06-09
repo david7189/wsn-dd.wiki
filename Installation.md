@@ -17,5 +17,5 @@ $ source .bashrc
 
 Now you need to configure the database for the project. First, you need to start the Apache and MySQL services. Follow these steps:
 
-```bash
+```console
 # /opt/lampp/manager-linux.run
