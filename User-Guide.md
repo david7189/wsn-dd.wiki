@@ -1,1 +1,1 @@
-Hello
+This entry explains, through a use case, how to use the WSN-DD tool. If you haven't yet installed it, you need to click [here](https://github.com/david7189/wsn-dd/wiki/Installation/) and follow all its steps.
