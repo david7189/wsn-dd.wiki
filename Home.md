@@ -8,6 +8,6 @@ Please click on the link [Installation](https://github.com/david7189/wsn-dd/wiki
 
 Once installed, go to [User Guide](https://github.com/david7189/wsn-dd/wiki/User-Guide) to learn how to use the tool as a regular user.
 
-Finally, go to [Developer Information](https://github.com/david7189/wsn-dd/wiki/Developer_Information) to learn detailed information on how the tool works in case you want to improve or make some tweaks on the project.
+Finally, go to [Developer Information](https://github.com/david7189/wsn-dd/wiki/Developer-Information) to learn detailed information on how the tool works in case you want to improve or make some tweaks on the project.
 
 We've all worked hard on this tool and expect you'll find it intuitive and easy to use. However, In case you find a bug or need more information than what is provided in this Wiki, feel free to email me at david7189@gmail.com.
