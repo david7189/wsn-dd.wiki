@@ -10,7 +10,7 @@ Download the code from this Github page ([here](https://github.com/david7189/wsn
 
 Create a global variable called **WSN_DD** that points to the _wsn_dd_ folder you created in the previous step. This can be achieved in a number of ways. The easiest is to edit the _.bashrc_ file that resides inside the root folder of the user account you will be working in and put a new line at the end declaring the new variable. The detailed instrunctions for doing so are:
 ```bash
-$ cd
+$ cd ~
 $ echo "export WSN_DD=/opt/lampp/htdocs/wsn_dd" >> .bashrc
 $ source .bashrc
 ```
