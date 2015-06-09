@@ -15,7 +15,7 @@ $ echo "export WSN_DD=/opt/lampp/htdocs/wsn_dd" >> .bashrc
 $ source .bashrc
 ```
 
-Now you need to configure the database for the project. First, you need to start the Apache and MySQL services. This is achieved by typing the following as the root user:
+Now you need to create and configure the database for the project. First, you need to start the Apache and MySQL services. This is achieved by typing the following as the root user:
 
 ```console
 # /opt/lampp/manager-linux.run
@@ -24,4 +24,6 @@ Now you need to configure the database for the project. First, you need to start
 That should open a GUI that helps you manage the XAMPP services. On this window, go to the second tab called "Manage Servers" and click **Start** on the _MySQL Database_ and _Apache Web Server_. After a couple of seconds, a light should tilt green on the left of both of these services and the Status column should display "Running":
 
 ![Services](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/services.png)
+
+Now, go to your default browser and type "localhost/phpmyadmin" on the URL. You should be redirected to the MySQL management site. Click on the first tab that says "Databases" and on the _Create database_ form, type "wsn-dd"
 ![DB](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/db.png)
