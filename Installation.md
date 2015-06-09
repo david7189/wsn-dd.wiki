@@ -21,4 +21,5 @@ Now you need to configure the database for the project. First, you need to start
 # /opt/lampp/manager-linux.run
 ```
 
-That should open a GUI that helps you manage the XAMPP services. On this window, go to the second tab called "Manage Servers" and click _Start_ on the _MySQL Database_ and _Apache Web Server_.
+That should open a GUI that helps you manage the XAMPP services. On this window, go to the second tab called "Manage Servers" and click **Start** on the _MySQL Database_ and _Apache Web Server_. After a couple of seconds, a light should tilt green on the left of both of these services and the Status column should display "Running":
+
