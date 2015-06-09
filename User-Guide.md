@@ -1,1 +1,11 @@
 This entry explains, through a use case, how to use the WSN-DD tool. If you haven't yet installed it, you need to click [here](https://github.com/david7189/wsn-dd/wiki/Installation/) and follow all its steps. To go back to the Home of the Wiki, click [here](https://github.com/david7189/wsn-dd/wiki/).
+
+You need to start the Apache and MySQL services. This is achieved by typing the following as the root user:
+
+```console
+# /opt/lampp/manager-linux.run
+```
+
+That should open a GUI that helps you manage the XAMPP services. On this window, go to the second tab called "Manage Servers" and click **Start** on the _MySQL Database_ and _Apache Web Server_. After a couple of seconds, a light should tilt green on the left of both of these services and the Status column should display "Running":
+
+![Services](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/services.png)
