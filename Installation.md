@@ -44,3 +44,9 @@ Next up is the Google API that the project will use to log in users using their 
 Go to [https://console.developers.google.com/project](https://console.developers.google.com/project) and click on "Create Project". On the menu to the left, click on **APIs & auth** and then on **Credentials**. Click on **Create new key** and on the pop-up menu, click on **Server key**. You should be able to see some codes that just appeared on the screen. You'll be needing the Client ID and the Client Secret later on, so please write them down on a separate file.
 
 Once again, go to the _wsn_dd_ folder and, inside it, go to the _auth_ folder. Open both the **db_config.php** and the **google_config.php** files. On the first file, you need to enter your username and password for the database on lines 3 and 4 respectively. If you have not made any additional changes to the database, your username should be "root" and your password should be blank (""). On the second file, you need to enter the Google Client ID and Google Client Secret you should already have, on lines 3 and 4.
+
+Go to the XAMPP management GUI you opened earlier (if you closed it, you can reopen it by following the very same steps you used to open it) and hit "Restart" on both the services (or simply "Start" if you had previously shut them down).
+
+If everything's been done correctly so far, it's finally time to test the tool on your browser. Go to _localhost/wsn_dd_ and if you see the following screen, congratulations and welcome to the Wireless Sensor Network Deployment Design tool:
+
+![Project](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/project.png)
