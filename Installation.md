@@ -68,4 +68,4 @@ That'll let you open the file _httpd-xampp.conf_ for editing. Go to the end of t
 
 Type Ctrl+X to close and when prompted if you want to save the changes, hit "y" and enter. After this step, you need to restart the services once again.
 
-You're done with the installation process. To go back to the home of the Wiki, click [here](https://github.com/david7189/wsn-dd/wiki). To go to the User 
+You're done with the installation process. To go back to the home of the Wiki, click [here](https://github.com/david7189/wsn-dd/wiki). To go to the User Guide and actually learn to use the tool, click [here](https://github.com/david7189/wsn-dd/wiki/User-Guide).
