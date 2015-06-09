@@ -1,1 +1,1 @@
-This entry explains how to install the WSN-DD tool on a Linux machine. To go back to Home, click on [Home](https://github.com/david7189/wsn-dd/wiki).
+This entry explains how to install the WSN-DD tool on a Linux machine. To go back to Home, click [here](https://github.com/david7189/wsn-dd/wiki).
