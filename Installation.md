@@ -29,4 +29,4 @@ Now, go to your default browser and type "localhost/phpmyadmin" on the URL. You 
 
 ![DB](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/db.png)
 
-You have just created the database that will be used to store the data of the deployments you will create.
+You have just created the database that will be used to store the data of your future deployments. However, it still lacks the structure. In the _wsn_dd_ folder
