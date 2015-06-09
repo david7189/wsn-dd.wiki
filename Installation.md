@@ -39,4 +39,6 @@ Now click on the second tab called _SQL_, paste all of the contents you copied f
 
 You should see a green message saying that the SQL queries were executed correctly.
 
-Next up is the Google API that the project will use to log in users using their Google accounts. Essentially, you need a _Client ID_ and a _Client Secret_ which are provided by Google. We will provide you with some general instructions for obtaining them, but you will find the official documentation from [this site](https://developers.google.com/api-client-library/php/auth/api-keys)
+Next up is the Google API that the project will use to log in users using their Google accounts. Essentially, you need a _Client ID_ and a _Client Secret_ which are provided by Google. We will give you some general instructions for obtaining them, but you should head over to the official documentation from [this site](https://developers.google.com/api-client-library/php/auth/api-keys) in case you run into any trouble. Naturally, you need to have a Google account to continue.
+
+Go to [https://console.developers.google.com/project](https://console.developers.google.com/project) and click on "Create Project". On the menu to the left, click on **APIs & auth** and then on **Credentials**.
