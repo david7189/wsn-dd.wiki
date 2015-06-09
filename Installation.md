@@ -4,4 +4,6 @@ First things first: You need a Linux machine. You can work on a virtual machine 
 
 Once you have your environment all set up, you need to have SNEE properly installed on your machine. Steps for doing so are available (or should be) [here](https://github.com/SNEEManchester/SNEEManchester.github.io/wiki).
 
+You need to have Apache, PHP and MySQL installed. For this purpose, we have chosen to install XAMPP due to its ease of installation and management. Download XAMPP from [this site](https://www.apachefriends.org/index.html) and learn how to install it from [this site](https://www.apachefriends.org/faq_linux.html)
+
 Download the code from this Github page ([here](https://github.com/david7189/wsn-dd/)) and place it in the _htdocs_ folder of lampp.
