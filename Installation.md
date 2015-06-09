@@ -29,4 +29,7 @@ Now, go to your default browser and type "localhost/phpmyadmin" on the URL. You 
 
 ![DB](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/db.png)
 
-You have just created the database that will be used to store the data of your future deployments. However, it still lacks the structure. In the root of the _wsn_dd_ folder, you will find a file called **SQL_TABLES_2.sql**. Open it using whatever editor you prefer and copy all of its contents. Now, go back to the _phpmyadmin_ page you opened earlier where you should now be able to see the _wsn-dd_ database on the menu to the left. 
+You have just created the database that will be used to store the data of your future deployments. However, it still lacks the structure. In the root of the _wsn_dd_ folder, you will find a file called **SQL_TABLES_2.sql**. Open it using whatever editor you prefer and copy all of its contents. Now, go back to the _phpmyadmin_ page you opened earlier where you should now be able to see the _wsn-dd_ database on the menu to the left. Click on it to open the database. You should see a minus sign to the left of it and a list of the tables it contains (none, for now):
+
+![DB2](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/db2.png)
+
