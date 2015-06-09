@@ -2,4 +2,6 @@ This entry explains how to install the WSN-DD tool on a Linux machine. To go bac
 
 First things first: You need a Linux machine. You can work on a virtual machine if you want. We recommend a Debian-based distro like Ubuntu or Linux Mint, but any distro should work.
 
-Next, you need to have SNEE properly installed on your machine. Steps for doing so are available (or should be) [here](https://github.com/SNEEManchester/SNEEManchester.github.io/wiki)
+Once you have your environment all set up, you need to have SNEE properly installed on your machine. Steps for doing so are available (or should be) [here](https://github.com/SNEEManchester/SNEEManchester.github.io/wiki).
+
+Download the code from this 
