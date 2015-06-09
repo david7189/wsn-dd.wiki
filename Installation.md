@@ -1,1 +1,1 @@
-This is the installation
+This entry explains how to install the WSN-DD tool on a Linux machine. To go back to Home, click on [Home](https://github.com/david7189/wsn-dd/wiki).
