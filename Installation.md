@@ -53,7 +53,7 @@ If everything's been done correctly so far, it's finally time to test the tool o
 
 ## Optional: Running the project as a web server
 
-The xampp you installed is configured by default to run display webpages that are requested only inside localhost. You need to configure it to allow it to be accessed from remote locations (like an actual web server).
+The xampp you installed is configured by default to run display webpages that are requested only inside localhost. If you will only be accessing the project locally, you don't need to follow this step. However, you need to configure it to allow it to be accessed from remote locations (like an actual web server).
 
 Do the following from a terminal as root user:
 
@@ -65,3 +65,5 @@ Do the following from a terminal as root user:
 That'll let you open the file _httpd-xampp.conf_ for editing. Go to the end of the file and put a hash sign at the beginning of all the lines after the one that says: **New XAMPP security concept**. That should end up with a file looking like this at the end:
 
 ![Security](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/security.png)
+
+Type Ctrl+X to close and when prompted if you want to save the changes, hit "y" and enter. After this step, you need to restart the services once again.
