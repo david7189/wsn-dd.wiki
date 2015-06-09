@@ -43,4 +43,4 @@ Next up is the Google API that the project will use to log in users using their 
 
 Go to [https://console.developers.google.com/project](https://console.developers.google.com/project) and click on "Create Project". On the menu to the left, click on **APIs & auth** and then on **Credentials**. Click on **Create new key** and on the pop-up menu, click on **Server key**. You should be able to see some codes that just appeared on the screen. You'll be needing the Client ID and the Client Secret later on, so please write them down on a separate file.
 
-Once again, go to the _wsn_dd_ folder and, inside it, go to the _auth_ folder. Open both the **db_config.php** and the **google_config.php** files.
+Once again, go to the _wsn_dd_ folder and, inside it, go to the _auth_ folder. Open both the **db_config.php** and the **google_config.php** files. On the first file, you need to enter your username and password for the database on lines 3 and 4 respectively. If you have not made any additional changes to the database, your username should be "root" and your password should be blank ("").
