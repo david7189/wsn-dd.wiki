@@ -36,3 +36,6 @@ You have just created the database that will be used to store the data of your f
 Now click on the second tab called _SQL_, paste all of the contents you copied from the _SQL_TABLES_2.sql_ file and click on the **Go** button:
 
 ![DB3](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/db3.png)
+
+You should see a green message saying that the SQL queriess were executed correctly.
+
