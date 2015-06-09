@@ -62,4 +62,6 @@ Do the following from a terminal as root user:
 # nano httpd-xampp.conf
 ```
 
-That'll let you open the file _httpd-xampp.conf_ for editing. Go to the end of the file and put a hash sign at the beginning of all the lines after the one that says: **New XAMPP security concept**.
+That'll let you open the file _httpd-xampp.conf_ for editing. Go to the end of the file and put a hash sign at the beginning of all the lines after the one that says: **New XAMPP security concept**. That should end up with a file looking like this at the end:
+
+![Security](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/security.png)
