@@ -21,3 +21,5 @@ Click on the big red button. It will redirect you to a Google page where you wil
 Once logged it, the page will redirect you to the starting point of the deployment management menu:
 
 ![Home](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/home.png)
+
+Notice, on the left, you have a small block where you'll be able to log out from the tool whenever you want. On that same block, you should see, as well, a picture and profile name of the person currently logged-in. On the upper-right corner there is a language menu that currently supports english and spanish. The main block in the middle allows you to create, load and manage (share, unshare, modify, delete and copy) your deployment. We'll walk you through all of these steps eventually, but for now, let's start by creating a new deployment.
