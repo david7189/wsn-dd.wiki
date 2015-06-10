@@ -13,3 +13,7 @@ That should open a GUI that helps you manage the XAMPP services. On this window,
 Next, go to your browser and type "localhost/wsn-dd". That should send you to the index page of the project, which should look like this:
 
 ![Project](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/project.png)
+
+Click on the big red button. It will redirect you to a Google page where you will be able to login using your regular google account (if you weren't already logged in on the same browser).
+
+![Login](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/login.png)
