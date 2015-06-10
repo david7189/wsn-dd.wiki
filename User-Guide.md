@@ -17,3 +17,7 @@ Next, go to your browser and type "localhost/wsn-dd". That should send you to th
 Click on the big red button. It will redirect you to a Google page where you will be able to login using your regular google account (if you weren't already logged in on the same browser).
 
 ![Login](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/login.png)
+
+Once logged it, the page will redirect you to the starting point of the deployment management menu:
+
+![Home](https://github.com/david7189/wsn-dd/blob/master/images/Wiki/home.png)
