@@ -53,7 +53,7 @@ If everything's been done correctly so far, it's finally time to test the tool o
 
 ## Optional: Running the project as a web server
 
-The xampp you installed is configured by default to run display webpages that are requested only inside localhost. If you will only be accessing the project locally, you don't need to follow this step. However, you need to configure it to allow it to be accessed from remote locations (like an actual web server).
+The xampp you installed is configured by default to run display webpages that are requested only inside localhost. If you will only be accessing the project locally, you don't need to follow this step. However, you may need to configure it so it can be accessed from remote locations (like an actual web server).
 
 Do the following from a terminal as root user:
 
